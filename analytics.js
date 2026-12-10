@@ -32,6 +32,14 @@
           section: 'guide:' + page,
           via: 'button'
         });
+        try {
+          if (window.fbq) fbq('track', 'InitiateCheckout', {
+            content_category: STORE,
+            content_name: (a.dataset.title || (t ? t.textContent.trim() : a.textContent.trim())).slice(0, 100),
+            content_ids: [a.dataset.id || ''],
+            content_type: 'product'
+          });
+        } catch (e2) {}
       } else if (/facebook\.com|instagram\.com|chat\.whatsapp\.com/.test(a.href)) {
         gtag('event', 'click_social', { network: a.hostname, place: 'guide:' + page });
       }
