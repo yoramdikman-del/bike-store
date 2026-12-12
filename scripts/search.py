@@ -1,4 +1,4 @@
-# חיפוש מוצרים באלי אקספרס לפי מילות חיפוש, לצורך מחקר בלבד (לא משנה את האתר).
+# חיפוש מוצרים באתר הקניות לפי מילות חיפוש, לצורך מחקר בלבד (לא משנה את האתר).
 # קורא את search/queries.txt (שורה = חיפוש) וכותב את כל התוצאות ל-search/results.json.
 # הסוד נקרא מ-ALI_APP_SECRET ב-GitHub Secrets.
 import os, sys, json, time, hmac, hashlib, datetime, requests

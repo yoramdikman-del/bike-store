@@ -21,7 +21,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install requests
-      - name: חיפוש באלי אקספרס
+      - name: חיפוש באתר הקניות
         env:
           ALI_APP_SECRET: ${{ secrets.ALI_APP_SECRET }}
         run: python scripts/search.py

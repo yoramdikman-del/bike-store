@@ -1,10 +1,10 @@
 # The Bike Shop – אביזרי אופניים לכביש ולשטח
 
-אתר סטטי (GitHub Pages, בכתובת myripo.com/bike-store) שמציג אביזרי אופניים מחנויות מותג רשמיות באלי אקספרס, עם קישורי שותפים (מזהה מעקב bikesite).
+אתר סטטי (GitHub Pages, בכתובת myripo.com/bike-store) שמציג אביזרי אופניים מחנויות מותג רשמיות, עם קישורי שותפים (מזהה מעקב bikesite).
 נבנה מאותה תבנית כמו camping-store ו-photo-store.
 
 - `index.html` – האתר. קורא את המוצרים מ-`data/products.json`.
-- `how-to-buy.html` – מדריך "איך קונים נכון באלי אקספרס" (משותף לכל החנויות).
+- `how-to-buy.html` – מדריך "איך קונים נכון מחו״ל" (משותף לכל החנויות).
 - `data/products.json` – האוספים, סוגי הרכיבה (activities) והמוצרים. מוצר עם `status: pending` מוסתר עד שיורם מאשר.
 - `scripts/search.py` + `search.yml` – חיפוש מחקר לפי `search/queries.txt`. רץ אוטומטית כשהקובץ משתנה. לא משנה את האתר.
 - `scripts/make_links.py` + `make-links.yml` – יצירת קישורי שותפים (bikesite) למוצרים ממתינים.
