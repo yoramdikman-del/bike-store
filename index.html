@@ -611,6 +611,8 @@ function showProduct(id){
   if (!p) { history.replaceState(null, '', '#'); setCollection(''); return; }
   setCollection(p.collection);
   track('view_item', {item_id: p.id, item_brand: p.brand, item_category: p.collection, item_name: p.title});
+  // Meta: ViewContent לדף מוצר (#p/...) – מאפשר קהל לפי מוצר
+  try { if (window.fbq) fbq('track', 'ViewContent', {content_category: STORE, content_name: String(p.title || '').slice(0, 100), content_ids: [p.id], content_type: 'product'}); } catch (e) {}
   const el = $('list').querySelector(`[data-pid="${p.id}"]`);
   if (el) { el.classList.add('hl'); setTimeout(() => el.scrollIntoView({block: 'center'}), 60); }
 }

@@ -243,7 +243,7 @@ fetch('data/products.json', {cache: 'no-cache'}).then(r => r.json()).then(db => 
       return `<div class="pk"><div class="im">${p.img ? `<img loading="lazy" referrerpolicy="no-referrer" src="${esc(p.img)}" alt="${esc(p.title)}" onerror="imgFail(this)">` : ''}</div>
         <div class="bd"><span class="why">${esc(why)}</span><div class="t"><span>${esc(p.brand)}</span> ${esc(p.title)}</div>
         <div class="m">${p.rating}% חיובי · ${Number(p.sold).toLocaleString('he-IL')} נמכרו · ${p.variant ? 'כ־' : 'החל מ־'}<bdi dir="ltr">${Math.round(p.price)}$</bdi></div>
-        <a href="${esc(p.link)}" target="_blank" rel="noopener sponsored">לרכישה ←</a></div></div>`;
+        <a href="${esc(p.link)}" target="_blank" rel="noopener sponsored" data-id="${esc(p.id)}" data-brand="${esc(p.brand)}" data-coll="${esc(p.collection)}" data-title="${esc(p.title)}">לרכישה ←</a></div></div>`;
     }).join('');
   });
 }).catch(() => document.querySelectorAll('.picks').forEach(b => b.innerHTML = '<p>המוצרים נמצאים בחנות.</p>'));
