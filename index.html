@@ -241,6 +241,8 @@ nav.cols button[aria-current="page"]{background:var(--ink);color:var(--paper)}
 .home-hero h1{margin:0;font-family:var(--f-display);font-weight:700;font-size:clamp(2.6rem,7vw,5rem);line-height:1}
 .home-hero p{margin:18px 0 28px;font-size:1.2rem;line-height:1.55;max-width:34ch}
 .home-hero .cta{display:inline-block;padding:16px 30px;border-radius:999px;background:#f3f5ef;color:#14181b;text-decoration:none;font-weight:700;font-size:1.15rem;box-shadow:0 6px 0 var(--accent)}
+.home-hero .cta-solve{display:table;margin-top:20px;background:transparent;color:#f3f5ef;border:3px solid #c9e63c;box-shadow:none;padding:13px 27px}
+.home-hero .cta-solve:hover{background:#c9e63c;color:#14181b}
 .home-hero .art{flex:1 1 320px;min-width:0;position:relative;max-width:420px;margin-inline:auto}
 .home-hero .art svg{width:100%;height:auto;display:block}
 .home-hero .badge{position:absolute;top:0;left:0;width:118px;height:118px;border-radius:50%;background:var(--mustard);color:#14181b;display:grid;place-items:center;text-align:center;font-weight:700;font-size:1.05rem;line-height:1.15;transform:rotate(-12deg)}
@@ -334,6 +336,7 @@ nav.cols button.plan-tab[aria-current="page"]{background:var(--ink);color:var(--
         <h1 id="home-h">הרכיבה הבאה<br>מתחילה כאן</h1>
         <p>מחשבי דרך, פנסים, תיקים, כלים ומשאבות מהמותגים שהרוכבים באמת קונים. סרקנו אלפי מוצרים, השארנו רק חנויות רשמיות עם ביקורות טובות, ונשאר רק לעלות על האופניים.</p>
         <a class="cta" href="#tiles" onclick="event.preventDefault();document.getElementById('tiles').scrollIntoView({behavior:'smooth'})">מה צריך לרכיבה?</a>
+        <a class="cta cta-solve" href="solutions.html">מה מציק לכם ברכיבה?</a>
       </div>
       <div class="art">
         <svg viewBox="0 0 400 360" aria-hidden="true"><circle cx="200" cy="190" r="150" fill="#e8590c"></circle><rect x="30" y="300" width="340" height="14" rx="7" fill="#c9e43a"></rect><g fill="none" stroke="#14181b" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"><circle cx="115" cy="235" r="58"></circle><circle cx="290" cy="235" r="58"></circle><path d="M115 235 L170 140 L265 140 L290 235 M170 140 L208 235 L265 140 M208 235 L115 235"></path><path d="M150 118 H195"></path><path d="M255 112 L268 112 L265 140"></path></g><g fill="none" stroke="#f3f5ef" stroke-width="5"><circle cx="115" cy="235" r="40"></circle><circle cx="290" cy="235" r="40"></circle></g><circle cx="208" cy="235" r="12" fill="#c9e43a"></circle></svg>
